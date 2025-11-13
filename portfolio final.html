@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shobana Malathi K | Portfolio</title>
+
+<style>
+:root {
+  --primary: #9df9ef;
+  --secondary: #f0f4ff;
+  --text: #1b1b1b;
+  --accent:#e0afa0;
+  --card-bg: rgba(255, 255, 255, 0.6);
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: var(--secondary);
+  color: var(--text);
+  transition: 0.5s ease;
+}
+
+header {
+  text-align: center;
+  background: linear-gradient(135deg, var(--accent), var(--primary));
+  color: whitesmoke;
+  padding: 2.5rem 1rem;
+  box-shadow: 0 5px 20px var(--shadow);
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+header p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+h2 {
+  border-left: 5px solid var(--accent);
+  padding-left: 10px;
+  color: var(--accent);
+}
+
+.card {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+  box-shadow: 0 4px 10px var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px var(--shadow);
+}
+
+.skill {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  padding: 6px 12px;
+  margin: 5px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+.skill:hover {
+  background: var(--primary);
+}
+
+footer {
+  text-align: center;
+  background: var(--accent);
+  color: white;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-radius: 0 0 12px 12px;
+}
+
+.theme-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+  gap: 10px;
+}
+
+button {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  background: var(--accent);
+  color: white;
+  transition: 0.3s;
+}
+button:hover {
+  opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+  <header>
+    <h1>Shobana Malathi K</h1>
+    <p>Data Analytics | Machine Learning | Power BI | Web Development</p>
+    <p>
+      Email: <a href="mailto:shobanamalathi562@gmail.com" style="color:white;">shobanamalathi562@gmail.com</a> |
+      Place: Tuticorin, Tamil Nadu
+    </p>
+    
+  </header>
+
+  <div class="container">
+    <section>
+      <h2>Career Objective</h2>
+      <div class="card">
+        <p>
+          To secure a challenging position in a reputable organization where I can
+          utilize my academic knowledge, develop practical skills, and contribute
+          to company growth while building my career.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="card">
+        <h3>📊 Data-Driven Insights on Student Performance</h3>
+        <p>
+          Developed a system using Python and Power BI to analyze academic datasets
+          and predict outcomes using Random Forest. Included EDA, visualization,
+          and performance insights.
+        </p>
+        <p><b>Tech:</b> Python, Power BI, Pandas, Random Forest</p>
+      </div>
+
+      <div class="card">
+        <h3>💧 Water Supply Management System</h3>
+        <p>
+          Built a responsive HTML/CSS web app to track water delivery schedules,
+          streamline operations, and ensure user-friendly navigation.
+        </p>
+        <p><b>Tech:</b> HTML, CSS, MySQL</p>
+      </div>
+
+      <div class="card">
+        <h3>🍴 Zomato Data Analytics Dashboard</h3>
+        <p>
+          Cleaned and visualized a Zomato dataset to analyze sales and customer trends.
+          Created an interactive Power BI dashboard for insights and decision-making.
+        </p>
+        <p><b>Tech:</b> Power BI, Excel, Python</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="card">
+        <span class="skill">Python</span>
+        <span class="skill">Machine Learning</span>
+        <span class="skill">Power BI</span>
+        <span class="skill">MySQL</span>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">C</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="card">
+        <p><b>Master of Computer Application</b> — Francis Xavier Engineering College (CGPA: 9.34)</p>
+        <p><b>Bachelor of Computer Application</b> — Govindammal Aditanar College for Women (CGPA: 8.01)</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Internship</h2>
+      <div class="card">
+        <p><b>Data Analytics Intern</b> — M-Squared Software & Services Pvt. Ltd. (June–July 2025)</p>
+        <p>Assisted in analyzing datasets using Python, SQL, and Excel. Created dashboards and reports to support data-driven decision-making.</p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    © 2025 Shobana Malathi K | Portfolio  
+    | <a href="https://linkedin.com/in/shobana-malathi-k" style="color:white;">LinkedIn</a>
+  </footer>
+
+<script>
+function setTheme(theme) {
+  document.documentElement.setAttribute("data-theme", theme);
+}
+</script>
+
+</body>
+</html>
